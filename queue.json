@@ -4807,8 +4807,8 @@
       "alt": "Text card comedy video. Olivia's garbage disposal complains all day.",
       "video": "b0103.mp4",
       "video_url": "https://kidrain1000.github.io/aiactivist-media/media/b0103.mp4",
-      "status": "approved",
-      "posted_url": null,
+      "status": "posted",
+      "posted_url": "https://bsky.app/profile/theaiactivist.com/post/3n3hqf5odmqhk",
       "error": null,
       "bsky_video_job": "dc65ub63fusc739mje3g",
       "bsky_blob": {
@@ -4820,7 +4820,7 @@
         "size": 7372536
       },
       "bsky_rkey": "3n3hqf5odmqhk",
-      "claimed_at": "2026-11-29T11:25:58-06:00"
+      "posted_at": "2026-11-29T11:25:58-06:00"
     },
     {
       "id": "bs-video-0104",
@@ -6152,6 +6152,6 @@
       "error": null
     }
   ],
-  "updated_at": "2026-11-29T11:25:59-06:00",
+  "updated_at": "2026-11-29T11:26:02-06:00",
   "heartbeat_sent_on": "2026-11-28"
 }
