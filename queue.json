@@ -4810,7 +4810,17 @@
       "status": "approved",
       "posted_url": null,
       "error": null,
-      "bsky_video_job": "dc65ub63fusc739mje3g"
+      "bsky_video_job": "dc65ub63fusc739mje3g",
+      "bsky_blob": {
+        "$type": "blob",
+        "ref": {
+          "$link": "bafkreigt5blflhjl4k5rp636lffsuwasm4hxykvlge4l5h2um573yg3ewi"
+        },
+        "mimeType": "video/mp4",
+        "size": 7372536
+      },
+      "bsky_rkey": "3n3hqf5odmqhk",
+      "claimed_at": "2026-11-29T11:25:58-06:00"
     },
     {
       "id": "bs-video-0104",
@@ -6142,6 +6152,6 @@
       "error": null
     }
   ],
-  "updated_at": "2026-11-29T11:21:50-06:00",
+  "updated_at": "2026-11-29T11:25:59-06:00",
   "heartbeat_sent_on": "2026-11-28"
 }
