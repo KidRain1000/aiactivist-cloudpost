@@ -4830,8 +4830,8 @@
       "alt": "Text card comedy video. Boston. Liam's fridge is full of leftovers nobody will eat.",
       "video": "b0104.mp4",
       "video_url": "https://kidrain1000.github.io/aiactivist-media/media/b0104.mp4",
-      "status": "approved",
-      "posted_url": null,
+      "status": "posted",
+      "posted_url": "https://bsky.app/profile/theaiactivist.com/post/3n3kboxb4t252",
       "error": null,
       "bsky_video_job": "dc6r5km3fusc73acvva0",
       "bsky_blob": {
@@ -4843,7 +4843,7 @@
         "size": 8664950
       },
       "bsky_rkey": "3n3kboxb4t252",
-      "claimed_at": "2026-11-30T11:41:00-06:00"
+      "posted_at": "2026-11-30T11:41:00-06:00"
     },
     {
       "id": "bs-video-0105",
@@ -6167,6 +6167,6 @@
       "error": null
     }
   ],
-  "updated_at": "2026-11-30T11:41:01-06:00",
+  "updated_at": "2026-11-30T11:41:07-06:00",
   "heartbeat_sent_on": "2026-11-29"
 }
