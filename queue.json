@@ -4876,8 +4876,8 @@
       "alt": "Text card comedy video. Sophia calls the kitchen scale a bean counter.",
       "video": "b0107.mp4",
       "video_url": "https://kidrain1000.github.io/aiactivist-media/media/b0107.mp4",
-      "status": "approved",
-      "posted_url": null,
+      "status": "posted",
+      "posted_url": "https://bsky.app/profile/theaiactivist.com/post/3n3pd434jbtyx",
       "error": null,
       "bsky_video_job": "dc85fl4vphdc73clh3ug",
       "bsky_blob": {
@@ -4889,7 +4889,7 @@
         "size": 8362137
       },
       "bsky_rkey": "3n3pd434jbtyx",
-      "claimed_at": "2026-12-02T11:49:33-06:00"
+      "posted_at": "2026-12-02T11:49:33-06:00"
     },
     {
       "id": "bs-video-0108",
@@ -6197,6 +6197,6 @@
       "error": null
     }
   ],
-  "updated_at": "2026-12-02T11:49:34-06:00",
+  "updated_at": "2026-12-02T11:49:37-06:00",
   "heartbeat_sent_on": "2026-12-01"
 }
