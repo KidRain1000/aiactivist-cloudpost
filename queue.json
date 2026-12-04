@@ -6096,7 +6096,9 @@
       "posted_url": null,
       "error": null,
       "x_media_id": "2128937002326200320",
-      "x_media_at": "2026-12-04T13:38:29-06:00"
+      "x_media_at": "2026-12-04T13:38:29-06:00",
+      "x_media_ready": true,
+      "claimed_at": "2026-12-04T13:48:33-06:00"
     },
     {
       "id": "x-skit-S069",
@@ -6229,6 +6231,6 @@
       "error": null
     }
   ],
-  "updated_at": "2026-12-04T13:38:30-06:00",
+  "updated_at": "2026-12-04T13:48:33-06:00",
   "heartbeat_sent_on": "2026-12-03"
 }
