@@ -4922,8 +4922,8 @@
       "alt": "Text card comedy video. Carlos calls the blender a tornado in a cup.",
       "video": "b0109.mp4",
       "video_url": "https://kidrain1000.github.io/aiactivist-media/media/b0109.mp4",
-      "status": "approved",
-      "posted_url": null,
+      "status": "posted",
+      "posted_url": "https://bsky.app/profile/theaiactivist.com/post/3n3uf2xhi2poj",
       "error": null,
       "bsky_video_job": "dc9fuadq71nc738k9kcg",
       "bsky_blob": {
@@ -4935,7 +4935,7 @@
         "size": 7019252
       },
       "bsky_rkey": "3n3uf2xhi2poj",
-      "claimed_at": "2026-12-04T12:08:02-06:00"
+      "posted_at": "2026-12-04T12:08:02-06:00"
     },
     {
       "id": "bs-video-0110",
@@ -6227,6 +6227,6 @@
       "error": null
     }
   ],
-  "updated_at": "2026-12-04T12:08:03-06:00",
+  "updated_at": "2026-12-04T12:08:05-06:00",
   "heartbeat_sent_on": "2026-12-03"
 }
