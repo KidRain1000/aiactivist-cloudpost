@@ -6123,7 +6123,9 @@
       "x_link": true,
       "status": "approved",
       "posted_url": null,
-      "error": null
+      "error": null,
+      "x_media_id": "2129298070772850688",
+      "x_media_at": "2026-12-05T13:33:14-06:00"
     },
     {
       "id": "x-skit-S070",
@@ -6243,6 +6245,6 @@
       "error": null
     }
   ],
-  "updated_at": "2026-12-05T11:34:39-06:00",
+  "updated_at": "2026-12-05T13:33:15-06:00",
   "heartbeat_sent_on": "2026-12-04"
 }
