@@ -6121,13 +6121,13 @@
       "video": "s069.mp4",
       "video_url": "https://kidrain1000.github.io/aiactivist-media/media/s069.mp4",
       "x_link": true,
-      "status": "approved",
-      "posted_url": null,
+      "status": "posted",
+      "posted_url": "https://x.com/aiactivisthq/status/2129298549019910545",
       "error": null,
       "x_media_id": "2129298070772850688",
       "x_media_at": "2026-12-05T13:33:14-06:00",
       "x_media_ready": true,
-      "claimed_at": "2026-12-05T13:35:07-06:00"
+      "posted_at": "2026-12-05T13:35:07-06:00"
     },
     {
       "id": "x-skit-S070",
@@ -6247,6 +6247,6 @@
       "error": null
     }
   ],
-  "updated_at": "2026-12-05T13:35:07-06:00",
+  "updated_at": "2026-12-05T13:35:09-06:00",
   "heartbeat_sent_on": "2026-12-04"
 }
