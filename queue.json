@@ -4958,7 +4958,8 @@
         "size": 7829223
       },
       "bsky_rkey": "3n3wt45eadh26",
-      "attempts": 1
+      "attempts": 1,
+      "claimed_at": "2026-12-05T11:34:35-06:00"
     },
     {
       "id": "bs-video-0111",
@@ -6242,6 +6243,6 @@
       "error": null
     }
   ],
-  "updated_at": "2026-12-05T11:24:40-06:00",
+  "updated_at": "2026-12-05T11:34:36-06:00",
   "heartbeat_sent_on": "2026-12-04"
 }
