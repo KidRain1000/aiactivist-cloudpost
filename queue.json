@@ -4945,9 +4945,9 @@
       "alt": "Text card comedy video. San Antonio. Maria calls the air fryer a tiny oven.",
       "video": "b0110.mp4",
       "video_url": "https://kidrain1000.github.io/aiactivist-media/media/b0110.mp4",
-      "status": "approved",
-      "posted_url": null,
-      "error": "attempt 1: claim checkpoint failed (push -q): remote: Internal Server Error        \nremote: Request ID 6C32:5431E:446029:93200F:6B1448D3        \nremote: Time 2026-12-05T17:24:40Z\nTo https://github.com/KidRain1000/aiactivist-cloudpost\n ! [remote r",
+      "status": "posted",
+      "posted_url": "https://bsky.app/profile/theaiactivist.com/post/3n3wt45eadh26",
+      "error": null,
       "bsky_video_job": "dca4ctkoq1ks73fvk9og",
       "bsky_blob": {
         "$type": "blob",
@@ -4959,7 +4959,7 @@
       },
       "bsky_rkey": "3n3wt45eadh26",
       "attempts": 1,
-      "claimed_at": "2026-12-05T11:34:35-06:00"
+      "posted_at": "2026-12-05T11:34:35-06:00"
     },
     {
       "id": "bs-video-0111",
@@ -6243,6 +6243,6 @@
       "error": null
     }
   ],
-  "updated_at": "2026-12-05T11:34:36-06:00",
+  "updated_at": "2026-12-05T11:34:39-06:00",
   "heartbeat_sent_on": "2026-12-04"
 }
