@@ -4992,8 +4992,8 @@
       "alt": "Text card comedy video. Boston. Sarah is lost. She calls the GPS a tour guide.",
       "video": "b0123.mp4",
       "video_url": "https://kidrain1000.github.io/aiactivist-media/media/b0123.mp4",
-      "status": "approved",
-      "posted_url": null,
+      "status": "posted",
+      "posted_url": "https://bsky.app/profile/theaiactivist.com/post/3n43uxzdrsoyi",
       "error": null,
       "bsky_video_job": "dcbeqp5qfm5c73fl7du0",
       "bsky_blob": {
@@ -5005,7 +5005,7 @@
         "size": 8098719
       },
       "bsky_rkey": "3n43uxzdrsoyi",
-      "claimed_at": "2026-12-07T11:41:21-06:00"
+      "posted_at": "2026-12-07T11:41:21-06:00"
     },
     {
       "id": "bs-video-0124",
@@ -6273,6 +6273,6 @@
       "error": null
     }
   ],
-  "updated_at": "2026-12-07T11:41:22-06:00",
+  "updated_at": "2026-12-07T11:41:26-06:00",
   "heartbeat_sent_on": "2026-12-06"
 }
