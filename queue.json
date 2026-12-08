@@ -5015,8 +5015,8 @@
       "alt": "Text card comedy video. Iowa. Jason calls his self driving car a chicken.",
       "video": "b0124.mp4",
       "video_url": "https://kidrain1000.github.io/aiactivist-media/media/b0124.mp4",
-      "status": "approved",
-      "posted_url": null,
+      "status": "posted",
+      "posted_url": "https://bsky.app/profile/theaiactivist.com/post/3n46g7a6k6dw3",
       "error": null,
       "bsky_video_job": "dcc445qell4c73bbsft0",
       "bsky_blob": {
@@ -5028,7 +5028,7 @@
         "size": 8697371
       },
       "bsky_rkey": "3n46g7a6k6dw3",
-      "claimed_at": "2026-12-08T11:54:57-06:00"
+      "posted_at": "2026-12-08T11:54:57-06:00"
     },
     {
       "id": "bs-video-0125",
@@ -6288,6 +6288,6 @@
       "error": null
     }
   ],
-  "updated_at": "2026-12-08T11:54:57-06:00",
+  "updated_at": "2026-12-08T11:55:02-06:00",
   "heartbeat_sent_on": "2026-12-07"
 }
