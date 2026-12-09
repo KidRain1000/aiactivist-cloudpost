@@ -5038,8 +5038,8 @@
       "alt": "Text card comedy video. Melissa calls the backup camera the most boring show on TV.",
       "video": "b0125.mp4",
       "video_url": "https://kidrain1000.github.io/aiactivist-media/media/b0125.mp4",
-      "status": "approved",
-      "posted_url": null,
+      "status": "posted",
+      "posted_url": "https://bsky.app/profile/theaiactivist.com/post/3n4awp3qdhlw2",
       "error": null,
       "bsky_video_job": "dccp7do63rtc73b2b8ig",
       "bsky_blob": {
@@ -5051,7 +5051,7 @@
         "size": 7804182
       },
       "bsky_rkey": "3n4awp3qdhlw2",
-      "claimed_at": "2026-12-09T11:55:28-06:00"
+      "posted_at": "2026-12-09T11:55:28-06:00"
     },
     {
       "id": "bs-video-0126",
@@ -6303,6 +6303,6 @@
       "error": null
     }
   ],
-  "updated_at": "2026-12-09T11:55:29-06:00",
+  "updated_at": "2026-12-09T11:55:32-06:00",
   "heartbeat_sent_on": "2026-12-08"
 }
