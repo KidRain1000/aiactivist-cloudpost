@@ -5040,7 +5040,8 @@
       "video_url": "https://kidrain1000.github.io/aiactivist-media/media/b0125.mp4",
       "status": "approved",
       "posted_url": null,
-      "error": null
+      "error": null,
+      "bsky_video_job": "dccp7do63rtc73b2b8ig"
     },
     {
       "id": "bs-video-0126",
@@ -6292,6 +6293,6 @@
       "error": null
     }
   ],
-  "updated_at": "2026-12-08T19:56:51-06:00",
+  "updated_at": "2026-12-09T11:45:28-06:00",
   "heartbeat_sent_on": "2026-12-08"
 }
