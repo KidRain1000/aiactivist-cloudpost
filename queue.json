@@ -5084,8 +5084,8 @@
       "alt": "Text card comedy video. Michelle calls the EV charger a vending machine.",
       "video": "b0127.mp4",
       "video_url": "https://kidrain1000.github.io/aiactivist-media/media/b0127.mp4",
-      "status": "approved",
-      "posted_url": null,
+      "status": "posted",
+      "posted_url": "https://bsky.app/profile/theaiactivist.com/post/3n4fyflsr2ecu",
       "error": null,
       "bsky_video_job": "dce3juaell4c73da94c0",
       "bsky_blob": {
@@ -5097,7 +5097,7 @@
         "size": 8951861
       },
       "bsky_rkey": "3n4fyflsr2ecu",
-      "claimed_at": "2026-12-11T12:09:15-06:00"
+      "posted_at": "2026-12-11T12:09:15-06:00"
     },
     {
       "id": "bs-video-0128",
@@ -6333,6 +6333,6 @@
       "error": null
     }
   ],
-  "updated_at": "2026-12-11T12:09:16-06:00",
+  "updated_at": "2026-12-11T12:09:19-06:00",
   "heartbeat_sent_on": "2026-12-10"
 }
